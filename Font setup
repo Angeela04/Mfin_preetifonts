@@ -1,0 +1,8 @@
+docker exec -it (containerid) bash
+cd /usr/share/fonts
+mkdir truetype
+cp /opt/glassfish3/glassfish/domains/domain1/applications/synergy/resources/css/fonts/preeti.ttf /usr/share/fonts/truetype/
+Then restart the glassfish.:root@30a37b6a0b09:/opt/glassfish3/glassfish/bin# bash asadmin restart-domain domain1
+
+For copying file outside the docker : 
+docker cp /home/angeela/Downloads/Kalimati.ttf 30a37b6a0b09:/usr/share/fonts/truetype/
